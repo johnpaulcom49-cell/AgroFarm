@@ -1,0 +1,576 @@
+
+@media screen and (min-width: 320px) {
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        background-image: url(unsplash_b-0-LM0wzWM.png);
+        background-size: 100%;
+        background-position: 50%;
+        width: 100%;
+        height: 100%;
+    }
+    .grow{
+        text-align: center;
+        
+        color: white;
+    }
+    .grow span{
+        color: yellow;
+    }
+    .grow h6{
+        margin-top: 60px;
+        color: white;
+    }
+    .grow a{
+        color: white;
+        font-size: 30px;
+        padding-left: 70%;
+    }
+    /* ---------page--------- */
+    .image{
+        text-align: center;
+    }
+    .image img{
+        width: 120px;
+        margin-top: 50px;
+    }
+    .image p{
+        color: white;
+        font-size: 20px;
+    }
+    .btn{
+        display: flex;
+        gap: 150px;
+    }
+    .btn .btn1{
+        border: 1px solid green ;
+        border-radius: 40px;
+        width: 100px;
+        background: green;
+        color: white;
+        margin-left: 20px;
+        margin-top: 30px;
+        height: 36px;
+    }
+    .btn .paul{
+        border: 1px solid yellow ;
+        border-radius: 40px;
+        width: 100px;
+        background: yellow;
+        color: black;
+        margin-top: 30px;
+        height: 30px;
+        margin-right: 20px;
+    }
+    .image a{
+         color: white;
+         font-size: 30px;
+         padding-left: 70%;
+    }
+    /* ---------page3--------- */
+    .paul1 a{
+        color: white;
+        font-size: 30px;
+        padding-left: 80%;
+    }
+    .paul1{
+        text-align: center;
+        color: white;
+    }
+    .paul1 span{
+        text-decoration: underline;
+    }
+    .paul1 img{
+        width: 120px;
+        margin-top: 20px;
+    }
+    .paul1 h2{
+        color: yellow;
+        font-size: 30px;
+    }
+    .paul2{
+        display: flex;
+    }
+    .btc{
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+    .btc button{
+        border: 1px solid orange;
+        border-radius: 40px;
+        margin-left: 20px;
+        width: 80px;
+        height: 30px;
+        background-color: orange;
+        color: black;
+    
+    }
+    .btc button a{
+        text-decoration: none;
+        color: black;
+    }
+    .coin{
+        text-align: center;
+        color: white;
+    }
+    .coin button{
+        border: 1px solid orange;
+        border-radius: 40px;
+        width: 120px;
+        height: 30px;
+        background-color: orange;
+    }
+    /* ----------Farmer.html--------- */
+    .welcome{
+        display: flex;
+    }
+    .come img{
+        width: 50px;
+        margin-top: 30px;
+        padding-left: 20px;
+    }
+    .come h1{
+        color: yellow;
+        margin-top: 40px;
+        margin-left: 20px;
+        
+    }
+    .farme{
+        text-align: center;
+        margin-top: 30px;
+    }
+    .farme button{
+        margin-top: 30px;
+        width: 100px;
+        height: 30px;
+        border: 1px solid black;
+        background-color: orange;
+    }
+    .farme .bts{
+        margin-top: 130px;
+        background-color: yellow;
+        border-radius: 40px;
+        width: 150px;
+    }
+    .farme .bts, a{
+        text-decoration: none;
+        color: black;
+    }
+    .for{
+        text-align: center;
+        margin-top: 30px;
+    }
+    .for img{
+        width: 120px;
+    }
+    .for p{
+        margin-top: 30px;
+        color: white;
+    }
+    .for span{
+        color: yellow;
+    }
+    .for input{
+        border: 1px solid black;
+        border-radius: 40px;
+        width: 150px;
+        height: 20px;
+        margin-top: 40px;
+    }
+    .for button{
+        border: 1px solid yellow;
+        border-radius: 40px;
+        margin-top: 100px;
+        width: 100px;
+        height: 30px;
+        background-color: yellow;
+    }
+    /* -----------page4------------ */
+     .white{
+        /* position: absolute; */
+        display: flex;
+         height: 150px;   
+    }
+    
+    .hero{
+     position: absolute; 
+     
+
+    }
+    .hero a{
+        color: white;
+        font-size: 30px;
+        margin-left: 290px;
+    }
+    .hero img{
+        margin-left: 230px;
+        position: relative;
+        bottom: 80px;
+    }
+    .hero, .h1, .p{
+        color: white;
+        margin-left: 20px;
+        font-size: 25px;
+    }
+     .hero input{
+        border: 1px solid yellow;
+        color: black;
+        background-color: yellow;
+        width: 70%;
+        height: 30px;
+        margin-left: 30px;
+     }
+    .dp{
+        
+        margin-top: 0px;
+    }
+    .dp img{
+        width: x;
+    }
+    .vc{
+        display: flex;
+        flex-wrap: wrap;
+        /* gap: 15px; */
+    }
+    .vc img{
+        width: 90px;
+        margin-top: 120px;
+        margin-left: 50px;
+    }
+
+    /* -------------page5------------ */
+    .section img{
+        width: 340px;
+    }
+    .section a{
+        font-size: 170%;
+    }
+    .all{
+        display: flex;
+    }
+    .npk{
+        display: flex;
+        gap: 10px;
+        margin-top: 30px;
+        font-size: 10px;
+        margin-left: 20px;
+    }
+    .npk button{
+        width: 50px;
+        height: 20px;
+        border-radius: 20px;
+    }
+    .ky{
+        border: 1px solid cornsilk;
+        border-radius: 20px;
+        background-color: cornsilk;
+    }
+    .ky2{
+        display: flex;
+        justify-content: space-between;
+        
+    }
+    .ky2, .h6, .h3, .h4{
+        margin-top: 50px;
+        margin-right: 50px;
+        gap: 20px;
+    }
+    .ky2 img{
+          width: 100px;
+    }
+    .sky button{
+        border: 1px solid yellow;
+        border-radius: 20px;
+        width: 120px;
+        height: 40px;
+    }
+     /* -------organic------- */
+     .img2{
+        margin-left: 60px;
+     }
+     .Prime h2{
+        margin-left: 30px;
+     }
+     .Prime p{
+        margin-left: 30px;
+     }
+     .Prime img{
+        margin-left: 30px;
+     }
+     .Prime{
+         background: #D9D9D9;
+        margin-top: 30px;
+        padding-bottom: 170px;
+     }
+     .Prime img{
+        width: 300px;
+        margin-top: 20px;
+     }
+     .btn5{
+        margin-left: 150px;
+        margin-top: 90px;
+        width: px;
+        
+     }
+     /* --------------cart---------------- */
+     .pay{
+        border: 1px solid white;
+        border-radius: 20px;
+        background: white;
+        margin-top: 10px;
+        margin-left: 20px;
+        margin-right: 20px;
+     }
+     .pay h2{
+        text-align: center;
+        padding-bottom: 30px;
+     }
+     .png img{
+        width: 300px;
+        margin-top: 10px;
+        margin-left: 20px;
+     }
+     .but input{
+        width: 300px;
+        margin-top: 10px;
+        margin-left: 20px;
+        height: 30px;
+        border-radius: 40px;
+     }
+     .be{
+        display: flex;
+        margin-top: 10px;
+     }
+     .after img{
+        margin-left: 20px;
+     }
+     .after, .h2, .p{
+        margin-left: 20px;
+        margin-top: 10px;
+     }
+     .snp button{
+        width: 300px;
+        margin-left: 20px;
+        height: 30px;
+        border: 1px solid black;
+        border-radius: 40px;
+        background-color: orange;
+     }
+    .market{
+        display: flex;
+    }
+    .fr p{
+        margin-top: 20px;
+        border: 1px solid white;
+        border-radius: 40px;
+        background-color: #FEFFFD;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .vec img{
+        width: 100px;
+        text-align: center;
+        margin-left: 100px;
+        margin-top: 100px;
+
+    }
+    .vec button{
+        width: 200px;
+        height: 30px;
+        margin-left: 50px;
+        margin-top: 200px;
+        background-color: black;
+        color: white;
+
+    }
+
+/* ---------------page6----------------- */
+      .png2 img{
+        width: 100%;
+      }
+      .content{
+        display: flex;
+      }
+      .wrap img{
+        width: 100px;
+        margin-left: 30px;
+      }
+      .elem img{
+        width: 80%;
+        margin-left: 20px;
+        margin-top: 30px;
+
+      }
+       .sp{
+        border: 1px solid black;
+        border-radius: 10px;
+        margin-top: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .ky3{
+        display: flex;
+        justify-content: space-between;
+        
+    }
+    .ky3, .h6, .h3, .h4{
+        margin-top: 0px;
+        margin-right: 50px;
+        gap: 20px;
+    }
+    .ky3 img{
+          width: 100px;
+    }
+
+/* ------page8-------- */
+    .name button{
+        width: 60%;
+        height: 30px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        
+    }
+    .week {
+        position: absolute;
+    }
+    /* ------page8------- */
+    
+    
+}
+
+.hed{
+    background-image: url(unsplash_2E_dT65fyxo.png);
+    height: 6.5em;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    color: black;
+    font-size: x-large;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.order{
+    background-color: #E9F1EE;
+}
+.cropname{
+    margin-top: 10%;
+    margin-left: 5%;
+    margin-right: 5%;
+    background-color: #4BAF47;
+    border-radius: 1em;
+    display: flex;
+    justify-content: space-between;
+    gap: 30%;
+    align-items: center;
+    font-size: large;
+    color: white;
+
+}
+.subm{
+    margin-left: auto;
+    margin-right: auto;
+}
+.submit{
+    border: 5px solid black;
+    border-radius: 0.6em;
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 1em 4em;
+    background-color: yellow;
+    margin-top: 8%;
+    margin-left: 20%;
+}
+/* ------page9------ */
+.coco{
+    width: 6em;
+    border: 1px solid black;
+    padding: 0.5em 1em;
+    background-color: greenyellow;
+}
+.week{
+    width: 6em;
+    border: 1px solid black;
+    padding: 0%;
+    background-color: rgb(131,131, 196);
+    text-align: center;
+    align-content: center;
+}
+.divs{
+    margin-top:1.5em;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.middle{
+    margin: 2em;
+    padding: 2em;
+    border: 2px solid black;
+    border-radius: 1em;
+    background-color: #EEC044E5;
+    line-height: 1.5em;
+}
+.heady{
+    display: flex;
+    justify-content: space-around;
+}
+.heady img{
+    margin-bottom: 1em;
+}
+.inputandsubmit{
+    margin-top: 10%;
+    margin-left: 25%;
+    padding: 5%;
+    border-radius: 1em;
+    font-size: 1.2em;
+}
+.middle .img{
+    margin-left: 85%;
+    /* padding-bottom:; */
+    position: absolute;
+    bottom: 1%;
+    background-color: green;
+    padding: 7%;
+    padding-left: 10%;
+    border-top-right-radius: 1em;
+    border-bottom-right-radius: 1em;
+}
+.butons{
+    display: flex;
+    justify-content: space-around;
+    /* gap:3em */
+    width: 100%;
+    align-items: center;
+}
+.br,.bt{
+    border: 1px solid black;
+    padding: 1em;
+    border-radius: 0.7em;
+    align-items: center;
+    position: relative;
+    font-size: large;
+}
+.bt{
+    background-color: rgb(235,69,97);
+    padding-left: 10%;
+}
+.br{
+    background-color: rgb(74,183,74);
+    padding-right: 10%;
+}
+.bt img{
+    position: absolute;
+    left: 5%;
+}
+.br img{
+    position: absolute;
+    right: 7%;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    padding-top: 3em;
+}
